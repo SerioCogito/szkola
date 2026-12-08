@@ -1,0 +1,49 @@
+*{
+    font-family: Helvetica;
+}
+
+body{
+    background-color: #EAEAEA;
+}
+
+menu, footer{
+    background-color: #625B5B;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+img{
+    width: 100%;
+}
+
+ul{
+    margin-left: 40px;
+}
+
+menu a{
+    font-weight: 700;
+    background-color: #EAEAEA;
+    color: #625B5B;
+    padding: 10px;
+    margin: 50px;
+    border-radius: 20px;
+}
+
+menu a:hover{
+    background-color: #625B5B;
+    color: #EAEAEA;
+    border: #EAEAEA solid 1px;
+}
+
+table{
+    border: #625B5B dotted 1px;
+    width: 60%;
+    margin-left: 40px;
+    text-align: center;
+}
+
+.kontrolki{
+    margin: 5px;
+    
+}

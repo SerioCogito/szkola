@@ -18,22 +18,51 @@
     <main>
         <h3>Oblicz miesięczną ratę</h3>
 
-        <form>
-        <input type="checkbox">Kurs React.js<br>
-        <input type="checkbox">Kurs JavaScript<br>
-        Liczba rat: <input type="number"><br>
-        <select>
+        
+        <input type="checkbox" class="kontrolki" id="react">Kurs React.js<br>
+        <input type="checkbox" class="kontrolki" id="java">Kurs JavaScript<br>
+        Liczba rat: <input type="number" class="kontrolki" id="raty"><br>
+        <select class="kontrolki" id="miasto">
             <option>Warszawa</option>
             <option>Katowice</option>
             <option>Gdansk</option>
         </select><br>
-        <button type="submit" onclick="oblicz()">Oblicz</button>
+        <button type="button" onclick="oblicz()" class="kontrolki">Oblicz</button>
         <p id="wynik"></p>
-        </form>
+        
 
     </main>
     <footer>
         Autor strony: 87635t82
     </footer>
+
+    <script>
+        function oblicz(){
+            let react = document.getElementById('react').checked;
+            let java = document.getElementById('java').checked;
+            let raty = Number(document.getElementById('raty').value);
+            let miasto = document.getElementById('miasto').value;
+            let z = document.getElementById('wynik');
+            
+            let cenaReact = 5000
+            let cenaJava = 3000
+            let kwota = 0
+            let rata = 0
+            
+            if(react === true){
+               kwota += cenaReact 
+            }
+
+            if(java === true){
+                kwota += cenaJava
+            }
+
+            rata = kwota/raty;
+
+           
+            z.innerHTML = `kurs odbedzie sie w ${miasto}. Koszt calkowity ${kwota}. Placisz ${raty} rat po ${rata}`;
+
+        }
+    </script>
 </body>
 </html>
