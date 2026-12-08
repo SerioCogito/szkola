@@ -16,30 +16,21 @@
         <a href="https://moje-szkolenia.pl/">Nasz partner</a>
     </menu>
     <main>
-        <h3>Kursy komputerowe-programowanie</h3>
-        <table>
-            <tr>
-                <th>Nazwa</th>
-                <th>Liczba godzin</th>
-                <th>Cena</th>
-            </tr>
-            <tr>
-                <td>Kurs React.js</td>
-                <td>220</td>
-                <td>5000</td>
-            </tr>
-            <tr>
-                <td>Kurs JavaScript</td>
-                <td>150</td>
-                <td>3000</td>
-            </tr>
-        </table>
-        <h3>Adres do korespondencji</h3>
-        <ul>
-            <li>Adres: Katowice, ul. Mariacka 5</li>
-            <li>Telefon: 32 888 88 88</li>
-            <li><a href="mailto:kursy@komputerowe.pl">skontaktuj się</a></li>
-        </ul>
+        <h3>Oblicz miesięczną ratę</h3>
+
+        <form>
+        <input type="checkbox">Kurs React.js<br>
+        <input type="checkbox">Kurs JavaScript<br>
+        Liczba rat: <input type="number"><br>
+        <select>
+            <option>Warszawa</option>
+            <option>Katowice</option>
+            <option>Gdansk</option>
+        </select><br>
+        <button type="submit" onclick="oblicz()">Oblicz</button>
+        <p id="wynik"></p>
+        </form>
+
     </main>
     <footer>
         Autor strony: 87635t82
